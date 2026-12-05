@@ -62,16 +62,4 @@ Run `steamvr_overlay_vulkan.exe` (*or* `steamvr_overlay_vulkan` on Unix-like sys
 
 ## License
 
-This project is licensed under `Mozilla Public License 2.0` which can be found from the root of this project named `LICENSE`
-
-it comes with the following legal obligations:
-
-- credit the project author (Nyabsi)
-- disclose any changes done to files in scope of this project
-- ship the license visibly in your project, such as `licenses` folder
-
-### Exceptions
-
-You may additionally license files that start with `imgui_` under `src/backends/` with `MIT` license while preserving copyright and credit
-
-**NOTE: This is not legal advice, talk to your laywer or other legal representatives if you're uncertain**
+This project is licensed under `MIT` which can be found from the root of this project named `LICENSE`
